@@ -1,10 +1,10 @@
 {
   "format": "RHZ1",
-  "generated_utc": "2026-12-01T21:23:45+00:00",
+  "generated_utc": "2026-12-01T21:31:51+00:00",
   "valid_from": "2026-12-01",
   "valid_to": "2027-12-11",
-  "sha256": "d1047d5a3041b5e56814ea2d960c486b9762da722c9fa298a7bd5a9137277d4e",
-  "bytes": 46188,
+  "sha256": "12c09754d323b52f0e876b306b823c50eac30cc02ce6cfca2f235d4d52bd1624",
+  "bytes": 46189,
   "raw_bytes": 85180,
   "stations": 105,
   "trips": 1240,
