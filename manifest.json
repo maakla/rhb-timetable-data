@@ -1,0 +1,36 @@
+{
+  "format": "RHZ1",
+  "generated_utc": "2026-12-01T21:23:45+00:00",
+  "valid_from": "2026-12-01",
+  "valid_to": "2027-12-11",
+  "sha256": "d1047d5a3041b5e56814ea2d960c486b9762da722c9fa298a7bd5a9137277d4e",
+  "bytes": 46188,
+  "raw_bytes": 85180,
+  "stations": 105,
+  "trips": 1240,
+  "stop_times": 11608,
+  "calendars": 92,
+  "source": "opentransportdata.swiss / SBB SKI",
+  "feeds": [
+    {
+      "feed_publisher_name": "SBB",
+      "feed_publisher_url": "https://sbb.ch",
+      "feed_lang": "DE",
+      "feed_start_date": "20251214",
+      "feed_end_date": "20261212",
+      "feed_version": "20261128"
+    },
+    {
+      "feed_publisher_name": "SBB",
+      "feed_publisher_url": "https://sbb.ch",
+      "feed_lang": "DE",
+      "feed_start_date": "20261213",
+      "feed_end_date": "20271211",
+      "feed_version": "20261129"
+    }
+  ],
+  "source_sha256": [
+    "ae94830d8b0af966a14fec448f0092973d1606249f297a3acdf18b60b0492acd",
+    "e1f63581a1b60d83f4285ffc4e5260adfcdf7ced134d02a738d75f8a680c1817"
+  ]
+}
